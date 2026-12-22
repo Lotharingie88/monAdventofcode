@@ -2,7 +2,7 @@ program adventofcode;
 
 uses
   Vcl.Forms,
-  Unit1 in 'Unit1.pas' {Fadventofcod};
+  AdCode in 'AdCode.pas' {Fadventofcod};
 
 {$R *.res}
 
